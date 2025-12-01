@@ -4,7 +4,7 @@ export const navLinks = [
   { label: "Products", href: "/products" },
   { label: "Gains Calculator", href: "/gains-calculator" },
   { label: "Blog", href: "/blog" },
-  { label: "Contact Us", href: "#blog" },
+  { label: "Contact Us", href: "/contact-us" },
 ];
 
 export const vehicleMakes = [
